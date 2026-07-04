@@ -1,0 +1,33 @@
+{
+  "version": 4,
+  "machine": "generic_fdm_printer",
+  "material": {
+    "filament_diameter": 1.75,
+    "print_temperature_first_layer": 215,
+    "print_temperature": 210,
+    "bed_temperature_first_layer": 60,
+    "bed_temperature": 55,
+    "cooling_fan_speed_percent": 85
+  },
+  "settings": {
+    "layer_height": 0.2,
+    "initial_layer_height": 0.28,
+    "wall_line_count": 2,
+    "top_layers": 5,
+    "bottom_layers": 4,
+    "infill_density": 20,
+    "infill_pattern": "grid",
+    "print_speed": 60,
+    "travel_speed": 120,
+    "retraction_enable": true,
+    "retraction_distance": 6.5,
+    "retraction_speed": 35,
+    "support_enable": false,
+    "adhesion_type": "skirt",
+    "skirt_line_count": 3,
+    "skirt_distance": 6,
+    "enable_print_sequence": false,
+    "cooling_enable": true,
+    "ambient_temperature": 25
+  }
+}
